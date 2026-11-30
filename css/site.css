@@ -12,8 +12,8 @@
   --gold-soft: #c6aa78;
   --shadow: 0 18px 50px rgba(16, 36, 28, 0.08);
   --header: 76px;
-  --serif: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
-  --sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --serif: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+  --sans: "Source Sans 3", "Avenir Next", "Segoe UI", sans-serif;
   --content: 1180px;
   --wide: 1320px;
 }
@@ -82,9 +82,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 h1, h2, h3, .serif {
   font-family: var(--serif);
-  font-weight: 520;
-  letter-spacing: -0.025em;
-  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
 }
 
 h1 { font-size: clamp(2.7rem, 6vw, 5.15rem); margin: 0; }
@@ -398,7 +398,7 @@ p { margin: 0 0 1rem; }
   display: block;
   font-family: var(--serif);
   font-size: 2rem;
-  font-weight: 520;
+  font-weight: 600;
   letter-spacing: -0.03em;
 }
 
@@ -488,7 +488,7 @@ p { margin: 0 0 1rem; }
   display: block;
   font-family: var(--serif);
   font-size: 1.35rem;
-  font-weight: 520;
+  font-weight: 600;
   margin-bottom: 8px;
 }
 
@@ -546,7 +546,7 @@ td a { color: var(--forest); }
   padding: 16px;
 }
 
-.steps strong { display: block; font-family: var(--serif); font-size: 1.3rem; font-weight: 520; }
+.steps strong { display: block; font-family: var(--serif); font-size: 1.3rem; font-weight: 600; }
 
 .steps span { color: var(--muted); font-size: 0.92rem; }
 
@@ -783,7 +783,7 @@ textarea { min-height: 110px; resize: vertical; }
   display: block;
   font-family: var(--serif);
   font-size: 1.45rem;
-  font-weight: 520;
+  font-weight: 600;
   margin-bottom: 8px;
 }
 
